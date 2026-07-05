@@ -1,0 +1,149 @@
+.sidebar{
+    width:320px;
+    height:100vh;
+    background:#0d1223;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    padding:25px;
+    border-right:1px solid rgba(255,255,255,.08);
+}
+
+.logo-section{
+    display:flex;
+    gap:18px;
+    align-items:center;
+    margin-bottom:35px;
+}
+
+.logo-icon{
+    font-size:55px;
+}
+
+.logo-section h2{
+    font-size:38px;
+    margin:0;
+}
+
+.logo-section p{
+    margin-top:6px;
+    color:#9ca3af;
+}
+
+.new-chat-btn{
+
+    margin-top:10px;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    font-size:20px;
+
+    color:white;
+
+    font-weight:600;
+
+    background:linear-gradient(90deg,#3b82f6,#4f46e5);
+
+    transition:.3s;
+
+}
+
+.new-chat-btn:hover{
+
+    transform:translateY(-2px);
+
+}
+
+.recent-section{
+
+    margin-top:35px;
+
+    flex:1;
+
+}
+
+.recent-section h3{
+
+    color:#cbd5e1;
+
+    margin-bottom:20px;
+
+}
+
+.history-item{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    gap:15px;
+
+    padding:16px;
+
+    border-radius:12px;
+
+    margin-bottom:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.history-item:hover{
+
+    background:#1e293b;
+
+}
+
+.history-item.active{
+
+    background:#1d4ed8;
+
+}
+
+.history-item h4{
+
+    margin:0;
+
+    font-size:17px;
+
+}
+
+.history-item small{
+
+    color:#cbd5e1;
+
+}
+
+.logout-btn{
+
+    background:#ef4444;
+
+    color:white;
+
+    border:none;
+
+    padding:16px;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+}
+
+.logout-btn:hover{
+
+    background:#dc2626;
+
+}
